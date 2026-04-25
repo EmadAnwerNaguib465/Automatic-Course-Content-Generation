@@ -1,0 +1,8 @@
+langgraph
+langchain
+langchain-google-genai
+gradio
+python-dotenv
+langsmith
+langchain-ollama
+pydantic

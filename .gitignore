@@ -1,0 +1,21 @@
+# Environments
+.venv/
+env/
+venv/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Secrets
+.env
+
+# Images & Visualizations
+graph_structure.mmd
+graph_visualization.png
+
+# IDEs
+.vscode/
+.idea/
